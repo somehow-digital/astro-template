@@ -2,3 +2,4 @@ unocss
 esbuild
 voidzero
 tsrs
+tinypool
